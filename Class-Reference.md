@@ -22,9 +22,21 @@
 | Align Self | `self-` | `start`<br> `end`<br> `center`<br> `baseline`<br> `stretch` |
 | Align Content | `content-` | `start`<br> `end`<br> `center`<br> `around`<br> `between` |
 | <br>**Float** | | | 
+| Float | `f-` | `left`, `right`, `none` |
+| Clearfix | `clearfix` |
 | <br>**Grid** | | | 
-| <br>**Interaction** | | | 
+| Container | `container` | |
+| Columns | `col-` | `1` - `12` |
+| Push | `push-` | `1` - `12` |
 | <br>**Length** | | | 
+| Width | `w-` | `1` - `10` |
+| Width (%) | `wp-` | `10`, `20`, ..., `100` |
+| Max Width | `maxw-` | `1` - `10` |
+| Max Width (%) | `wp-` | `10`, `20`, ..., `100` |
+| Height | `h-`  | `1` - `10` |
+| Height (%) | `hp-` | `10`, `20`, ..., `100` |
+| Max Width | `maxh-` | `1` - `10` |
+| Max Height (%) | `maxhp-` | `10`, `20`, ..., `100` |
 | <br>**Overlay** | | | 
 | <br>**Position** | | | 
 | <br>**Ratio** | | | 
@@ -33,3 +45,4 @@
 | <br>**Style** | | | 
 | <br>**Table** | | | 
 | <br>**Type** | | | 
+| <br>**Interaction** | | | 
