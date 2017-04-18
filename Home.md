@@ -84,3 +84,5 @@
 | Lowercase | `lowercase` | |
 | Capitalize | `capitalize` | |
 | No Wrap |  `nowrap` | |
+| Display Typeset | `display` | |
+| Monospace Typeset | `monospace` | |
