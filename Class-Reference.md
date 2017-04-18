@@ -67,6 +67,9 @@
 | Margin Horizontal | `mx-` / `mxn-` | `0` - `10`, `auto` |
 | Margin Vertical | `my-` / `myn-` | `0` - `10`, `auto` |
 | <br>**Style** | | | 
-| <br>**Table** | | | 
+| Border | `b`, `bt`, `br`, `bb`, `bl` | `1` - `8` |
+| Shadow | `shadow` | | | 
+| Rounded | `rounded` | | |
+
 | <br>**Type** | | | 
 | <br>**Interaction** | | | 
