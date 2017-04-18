@@ -70,6 +70,3 @@
 | Border | `b`, `bt`, `br`, `bb`, `bl` | `1` - `8` |
 | Shadow | `shadow` | | | 
 | Rounded | `rounded` | | |
-
-| <br>**Type** | | | 
-| <br>**Interaction** | | | 
