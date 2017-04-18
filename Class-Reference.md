@@ -52,6 +52,20 @@
 | <br>**Ratio** | | | 
 | Ratio | `ratio` | `1_1`, `1_2`, `4_3`, `16_9`, ... |
 | <br>**Spacing** | | | 
+| Padding | `p-` | `0` - `10` |
+| Padding Top | `pt-` | `0` - `10` |
+| Padding Right | `pr-` | `0` - `10` |
+| Padding Bottom | `pb-` | `0` - `10` |
+| Padding Right | `pr-` | `0` - `10` |
+| Padding Horizontal | `px-` | `0` - `10` |
+| Padding Vertical | `py-` | `0` - `10` |
+| Margin | `m-` | `0` - `10` |
+| Margin Top | `mt-` / `mtn-` | `0` - `10` |
+| Margin Right | `mr-` / `mrn-` | `0` - `10` |
+| Margin Bottom | `mr-` / `mrn-` | `0` - `10` |
+| Margin Left | `ml-` / `mln-` | `0` - `10`, `auto` |
+| Margin Horizontal | `mx-` / `mxn-` | `0` - `10`, `auto` |
+| Margin Vertical | `my-` / `myn-` | `0` - `10`, `auto` |
 | <br>**Style** | | | 
 | <br>**Table** | | | 
 | <br>**Type** | | | 
