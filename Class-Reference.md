@@ -1,4 +1,4 @@
-| | Class | Options | 
+| Property | Class | Options | 
 |-|-------|---------|
 | <br>**Color** | | | 
 | Text Color | `c-` | `primary`<br> `secondary`<br> `success`<br> `warning`<br> `error` |
