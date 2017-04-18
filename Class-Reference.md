@@ -14,3 +14,7 @@
 | Flex Settings | `flex-` | `column`<br> `column-reverse`<br> `row`<br> `row-reverse`<br> `wrap`<br> `no-wrap` | 
 | Flex Grow | `flex-grow-` | `0`-`3` |
 | Flex Shrink | `flex-shrink-` | `0`-`3` |
+| Align Items | `items-` | `start`, `end`, `center`, `baseline`, `stretch` |
+| Justify Content | `content-` | `start`, `end`, `center`, `around`, `between` |
+| Align Self | `self-` | `start`, `end`, `center`, `baseline`, `stretch` |
+| Align Content | `content-` | `start`, `end`, `center`, `around`, `between` |
