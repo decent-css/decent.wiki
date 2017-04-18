@@ -77,3 +77,10 @@
 | Weight | `tw-` | `regular`<br> `semibold`<br> `bold` |
 | Alignment | `ta-` | `left`, `right`, `center` |
 | Vertical Alignment | `va-` | `top`<br> `middle`<br> `bottom`<br> `text-top`<br> `text-bottom`<br> `baseline`<br> `sub`<br> `super`<br> |
+| Strikethrough | `line-through` | |
+| Underline | `underline` | |
+| Italic | `italic` | | 
+| Uppercase | `uppercase` | |
+| Lowercase | `lowercase` | |
+| Capitalize | `capitalize` | |
+| No Wrap |  `nowrap` | |
