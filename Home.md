@@ -1,3 +1,5 @@
+## Full Class Reference
+
 | Property | Class | Options | 
 |-|-------|---------|
 | <br>**Color** | | | 
