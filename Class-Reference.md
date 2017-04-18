@@ -29,18 +29,28 @@
 | Columns | `col-` | `1` - `12` |
 | Push | `push-` | `1` - `12` |
 | <br>**Length** | | | 
-| Width | `w-` | `1` - `10` |
+| Width | `w-` | `0` - `10` |
 | Width (%) | `wp-` | `10`, `20`, ..., `100` |
-| Max Width | `maxw-` | `1` - `10` |
+| Max Width | `maxw-` | `0` - `10` |
 | Max Width (%) | `wp-` | `10`, `20`, ..., `100` |
-| Height | `h-`  | `1` - `10` |
+| Height | `h-`  | `0` - `10` |
 | Height (%) | `hp-` | `10`, `20`, ..., `100` |
-| Max Width | `maxh-` | `1` - `10` |
+| Max Width | `maxh-` | `0` - `10` |
 | Max Height (%) | `maxhp-` | `10`, `20`, ..., `100` |
 | <br>**Overlay** | | | 
+| Overlay | `overlay` |
 | <br>**Position** | | | 
+| Relative | `relative` | | |
+| Absolute | `absolute` | | |
+| Fixed | `fixed` | | |
+| Top | `top-` | `0`, `50`, `100` |
+| Right | `right-` | `0`, `50`, `100` |
+| Bottom | `bottom-` | `0`, `50`, `100` |
+| Left | `left-` | `0`, `50`, `100` |
+| z-index | `z-` | `1` - `5` |
+| z-index (-) | `zn-` | `1`, `10` |
 | <br>**Ratio** | | | 
-| <br>**Reset** | | | 
+| Ratio | `ratio` | `1_1`, `1_2`, `4_3`, `16_9`, ... |
 | <br>**Spacing** | | | 
 | <br>**Style** | | | 
 | <br>**Table** | | | 
